@@ -5,6 +5,7 @@ export default antfu({
   rules: {
     'perfectionist/sort-objects': 'error',
     'pnpm/yaml-enforce-settings': 'off',
+    'ts/no-explicit-any': 'error',
     'vue/attributes-order': [
       'error',
       {

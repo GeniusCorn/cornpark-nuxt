@@ -20,7 +20,7 @@ logs
 .agents/
 skills-lock.json
 
-# Issue tracker working files (see docs/agents/issue-tracker.md)
+# Local scratch files
 .scratch/
 
 # Misc
